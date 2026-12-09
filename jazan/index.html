@@ -77,9 +77,17 @@ footer{text-align:center;padding:26px 16px 50px;color:#51627d}
 <h2>صور من المعهد</h2>
 <div class="gallery"><figure><img src="49-p1.jpg" alt="المعهد نهارًا" loading="lazy"><figcaption>المعهد نهارًا</figcaption></figure><figure><img src="44-p2.jpg" alt="المعهد ليلًا" loading="lazy"><figcaption>المعهد ليلًا</figcaption></figure><figure><img src="50-p3.jpg" alt="قاعة تدريب 1" loading="lazy"><figcaption>قاعة تدريب 1</figcaption></figure><figure><img src="46-p4.jpg" alt="قاعة تدريب 2" loading="lazy"><figcaption>قاعة تدريب 2</figcaption></figure><figure><img src="47-p5.jpg" alt="قاعة تدريب 3" loading="lazy"><figcaption>قاعة تدريب 3</figcaption></figure><figure><img src="48-p6.jpg" alt="معمل الحاسب" loading="lazy"><figcaption>معمل الحاسب</figcaption></figure><figure><img src="51-p7.jpg" alt="مدخل المعهد" loading="lazy"><figcaption>مدخل المعهد</figcaption></figure></div>
 </section>
-<section>
+<section id="tour">
 <h2>جولة في المعهد</h2>
-<video controls muted playsinline preload="metadata" poster="52-tour.jpg" style="width:100%;max-width:420px;display:block;margin:auto;border-radius:14px"><source src="53-tour.mp4" type="video/mp4"></video>
+<video controls muted playsinline preload="metadata" poster="52-tour.jpg" style="width:100%;max-width:420px;display:block;margin:auto;border-radius:14px"><source src="53-tour.mp4" type="video/mp4" onerror="var s=document.getElementById('tour');if(s)s.style.display='none'"></video>
+</section>
+<section id="location">
+<h2>موقعنا</h2>
+<p>جازان، حي الشاطئ مخطط 5، خلف مجمع تداوي الطبي</p>
+<div style="margin-top:14px;border-radius:14px;overflow:hidden;border:1px solid #d3e2f7">
+<iframe title="موقع معهد مهارات العلم العالي للتدريب على خرائط جوجل" src="https://www.google.com/maps?q=16.916194,42.559306&z=16&output=embed" style="width:100%;height:340px;border:0;display:block" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+<a class="btn" href="https://maps.app.goo.gl/fm4HgjBcT3grXZXq7" target="_blank" rel="noopener">افتح الموقع في خرائط جوجل</a>
 </section>
 <section>
 <h2>للتسجيل والاستفسار</h2>
@@ -92,5 +100,6 @@ footer{text-align:center;padding:26px 16px 50px;color:#51627d}
 </main>
 <footer>© معهد مهارات العلم العالي للتدريب - جازان</footer>
 <a class="fab" href="https://wa.me/966554458001">واتساب</a>
+<script>(function(){var v=document.querySelector("#tour video");if(!v)return;var s=document.getElementById("tour");function h(){if(s)s.style.display="none";}v.addEventListener("error",h);setTimeout(function(){if(v.readyState===0&&v.networkState!==1)h();},4000);})();</script>
 </body>
 </html>
